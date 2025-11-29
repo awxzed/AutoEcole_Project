@@ -1,0 +1,57 @@
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe.config
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.pdb
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmEleve.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLecon.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLeconEleve.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmListeVehicules.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmVehicule.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.MDIConduite.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.Properties.Resources.resources
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.GenerateResource.Cache
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.CoreCompileInputs.cache
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.exe
+D:\BTS SIO\Formation\CSharpConversionVersion2010-2017\SLAM3\ProjetProfesseur\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.pdb
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csprojAssemblyReference.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmEleve.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLecon.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLeconEleve.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmListeVehicules.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmVehicule.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.MDIConduite.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.Properties.Resources.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.GenerateResource.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.CoreCompileInputs.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.exe
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.pdb
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe.config
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.pdb
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.AssemblyReference.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmEleve.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLecon.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLeconEleve.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmListeVehicules.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmVehicule.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.MDIConduite.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.Properties.Resources.resources
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.GenerateResource.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.CoreCompileInputs.cache
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.exe
+D:\BTS SIO\BlocCompetences\Bloc2\B2.3\ClientServeur\SqlServer\TP2022\ProjetEleve\AutoEcole\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.pdb
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe.config
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.exe
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\bin\Debug\ConduiteNivernaise.pdb
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.AssemblyReference.cache
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.SuggestedBindingRedirects.cache
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmEleve.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLecon.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmLeconEleve.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmListeVehicules.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.frmVehicule.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.MDIConduite.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.Properties.Resources.resources
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.GenerateResource.cache
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.csproj.CoreCompileInputs.cache
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.exe
+C:\Users\aboubarrada\Desktop\ConduiteNivernaise\ConduiteNivernaise\obj\Debug\ConduiteNivernaise.pdb
