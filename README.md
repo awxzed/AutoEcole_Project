@@ -1,4 +1,4 @@
-# ConduiteNivernaise – Portfolio BTS SIO SISR/SLAM
+# ConduiteNivernaise – BTS SIO SISR/SLAM
 
 Ce projet est une application de gestion d’auto-école réalisée dans le cadre du BTS SIO SISR/SLAM. Il regroupe des fonctionnalités de gestion des élèves, des leçons, des véhicules et du suivi pédagogique.
 
