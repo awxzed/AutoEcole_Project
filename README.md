@@ -35,5 +35,3 @@ Mettre en pratique les compétences acquises en développement d’applications 
 
 📧 **Contact**
 Pour toute question ou information complémentaire, contactez-moi via le site ou par email.
-
-🔗 [Projet similaire sur GitHub](https://github.com/awxzed/AutoEcole_Project)
